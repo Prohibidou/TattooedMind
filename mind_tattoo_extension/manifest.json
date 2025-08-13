@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Mind Tattoo Sutil",
+  "version": "1.0",
+  "description": "Muestra una insignia para recordarte ver una idea o frase inspiradora.",
+  "permissions": [
+    "alarms",
+    "storage",
+    "scripting",
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "128": "icon.png"
+  }
+}
